@@ -15,7 +15,7 @@
 **The extension that finds the cheapest basket on Cardmarket for your TCG cards, shipping included.**
 Riftbound, Pokémon, Magic, One Piece, Lorcana, Yu-Gi-Oh!, Dragon Ball… Add your cards or import a whole deck, scan the sellers, get the cheapest combination with real shipping rates, compare it with Cardmarket's Shopping Wizard and fill your cart in one click.
 
-🆕 **Version 1.44**: the VPN / 4G warning now only shows when your connection looks like a VPN or mobile data; new version notice with how to update on Firefox, Chrome or Edge.
+🆕 **Version 1.45**: Cardmarket Trustee Service fees estimated in the best basket and the comparison; import Pokémon decks from Limitless archetype pages; more reliable "Empty my Cardmarket cart".
 
 <br clear="left">
 
